@@ -1,0 +1,13 @@
+<section id="finder"><h2>Ingredient finder</h2>
+<div class="controls"><label>Name<input id="q" type="search" placeholder="e.g. niacinamide or BHA" autocomplete="off"></label>
+<label>Purpose<select id="t"><option value="">All</option></select></label></div>
+<p id="n" class="count" aria-live="polite"></p>
+<ul id="list" class="ingredients">{{LIST}}</ul>
+<p id="none" hidden>No match. Try another spelling, or the name printed on the back of the box.</p>
+<script>
+const items=[...document.querySelectorAll('#list li')],q=document.getElementById('q'),t=document.getElementById('t');
+[...new Set(items.map(i=>i.dataset.type))].sort().forEach(x=>t.add(new Option(x,x)));
+function run(){const s=q.value.trim().toLowerCase();let n=0;items.forEach(i=>{const head=(i.children[0].textContent+' '+i.children[1].textContent).toLowerCase();
+const ok=head.includes(s)&&(!t.value||i.dataset.type===t.value);i.hidden=!ok;n+=ok});document.getElementById('n').textContent=n+(n===1?' ingredient':' ingredients');document.getElementById('none').hidden=n>0}
+q.addEventListener('input',run);t.addEventListener('change',run);run();
+</script></section>

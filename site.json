@@ -1,0 +1,13 @@
+{"name":"Skincare Ingredients Guide","tagline":"what each ingredient does and how to use it",
+"headline":"What is that ingredient, and do you need it?","intro":"Look up 16 common skincare ingredients: what each one does, when to use it, and what to watch for. Every entry links to its source.",
+"description":"A searchable, sourced guide to skincare ingredients such as niacinamide, retinol and vitamin C, with guides to layering, labels, sunscreen and Korean skincare.",
+"base_url":"https://revitaglow-seo.github.io/skincare-ingredients-guide/","repo_url":"https://github.com/revitaglow-seo/skincare-ingredients-guide",
+"store":"RevitaGlow.pk","store_url":"https://revitaglow.pk/","store_desc":"an online skincare store based in Lahore, Pakistan",
+"reviewed":"1 January 2027","reviewed_iso":"2027-01-01","data":"data/ingredients.json","tool_first":true,
+"guides":[
+{"slug":"layering-routine","nav":"Layering","shop":"Comparing products? See <a href=\"https://revitaglow.pk/collections/serum\">serums at RevitaGlow.pk</a>."},
+{"slug":"read-a-label","nav":"Labels"},
+{"slug":"sunscreen-pakistan","nav":"Sunscreen","shop":"Comparing products? See <a href=\"https://revitaglow.pk/collections/sunscreen\">sunscreens at RevitaGlow.pk</a>."},
+{"slug":"hair-product-ingredients","nav":"Hair products","shop":"Comparing products? See <a href=\"https://revitaglow.pk/collections/shampoo\">shampoos at RevitaGlow.pk</a>."},
+{"slug":"korean-skincare-glossary","nav":"Korean terms","shop":"Comparing products? See <a href=\"https://revitaglow.pk/collections/toners-essences\">toners and essences at RevitaGlow.pk</a>."}
+]}
